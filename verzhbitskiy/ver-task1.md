@@ -13,8 +13,8 @@
 - адрес (почтовый индекс, страна, область, район, город, улица, дом, офис)
 
 ## Содержание проекта
-- [Диаграмма вариантов использования](ver-activity-diagram.md)
-- [Диаграммы деятельности](ver-activity-diagram.md)
-- [Диаграммы классов](ver-class-diagram.md)
-- [Диаграммы последовательности](ver-sequence-diagram.md)
-- [Диаграмма компонентов](ver-component-diagram.md)
+- [Диаграмма вариантов использования](ver-activity-diagram)
+- [Диаграммы деятельности](ver-activity-diagram)
+- [Диаграммы классов](ver-class-diagram)
+- [Диаграммы последовательности](ver-sequence-diagram)
+- [Диаграмма компонентов](ver-component-diagram)
